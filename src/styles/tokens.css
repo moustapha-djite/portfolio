@@ -1,0 +1,89 @@
+/* =========================================================================
+   Jetons de design
+   Palette imposée par le brief. Ne pas introduire de couleur hors de cette
+   liste : la sobriété du site tient à ce nombre restreint.
+   ========================================================================= */
+
+:root {
+  /* ---- Couleurs ---- */
+  --marine: #163a5c;
+  --marine-900: #0f2a44;
+  --marine-050: #eef3f8;
+
+  --turquoise: #2aa89d;
+  --turquoise-050: #e7f6f4;
+  --turquoise-600: #1f8f86; /* hachures de la rupture d'ERP */
+  --turquoise-700: #1c7d75; /* texte turquoise sur fond clair, contraste AA */
+  --turquoise-900: #17554f; /* texte de l'encart d'avertissement */
+  --turquoise-bord: rgba(42, 168, 157, 0.28);
+  --turquoise-bord-fort: rgba(42, 168, 157, 0.45);
+
+  --encre: #253142;
+  --gris: #6b7280;
+  --gris-clair: #9aa3b0;
+
+  --fond: #f6f8fb;
+  --blanc: #ffffff;
+  --code-texte: #dce6f0; /* texte du bloc DAX sur fond marine */
+
+  /* Voiles : blanc et marine translucides. Regroupés ici pour que
+     l'ensemble des couleurs du site soit déclaré au même endroit. */
+  --voile-entete: rgba(255, 255, 255, 0.92);
+  --sur-marine-92: rgba(255, 255, 255, 0.92);
+  --sur-marine-82: rgba(255, 255, 255, 0.82);
+  --sur-marine-80: rgba(255, 255, 255, 0.8);
+  --sur-marine-72: rgba(255, 255, 255, 0.72);
+  --sur-marine-35: rgba(255, 255, 255, 0.35);
+  --sur-marine-30: rgba(255, 255, 255, 0.3);
+  --sur-marine-22: rgba(255, 255, 255, 0.22);
+  --sur-marine-14: rgba(255, 255, 255, 0.14);
+  --sur-marine-12: rgba(255, 255, 255, 0.12);
+  --sur-marine-10: rgba(255, 255, 255, 0.1);
+  --sur-marine-05: rgba(255, 255, 255, 0.05);
+  --marine-voile: rgba(22, 58, 92, 0.9);
+  --marine-fonce-voile: rgba(15, 42, 68, 0.9);
+  --ombre-visionneuse: 0 24px 60px rgba(0, 0, 0, 0.4);
+  --trait: #e4e9f0;
+  --trait-fort: #cfd8e3;
+
+  /* ---- Typographie ---- */
+  --f-titre: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-texte: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-data: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Échelle typographique. Fluide entre 375 px et 1440 px. */
+  --t-display: clamp(2.25rem, 1.35rem + 3.8vw, 4rem);
+  --t-h1: clamp(1.9rem, 1.25rem + 2.7vw, 3.1rem);
+  --t-h2: clamp(1.45rem, 1.1rem + 1.4vw, 2.05rem);
+  --t-h3: clamp(1.1rem, 0.98rem + 0.5vw, 1.35rem);
+  --t-corps: clamp(1rem, 0.97rem + 0.14vw, 1.0625rem);
+  --t-petit: 0.9375rem;
+  --t-micro: 0.8125rem;
+
+  --lh-serre: 1.08;
+  --lh-titre: 1.22;
+  --lh-corps: 1.65;
+
+  /* ---- Rythme vertical et gouttières ---- */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 32px;
+  --e-7: 48px;
+  --e-8: 64px;
+  --e-9: 96px;
+  --e-10: 128px;
+
+  --largeur: 1180px;
+  --largeur-texte: 68ch;
+
+  /* ---- Traits, rayons, ombres ---- */
+  --rayon: 10px;
+  --rayon-s: 6px;
+  --ombre: 0 1px 2px rgba(22, 58, 92, 0.04), 0 8px 24px rgba(22, 58, 92, 0.05);
+  --ombre-forte: 0 2px 4px rgba(22, 58, 92, 0.06), 0 16px 40px rgba(22, 58, 92, 0.09);
+
+  --transition: 180ms cubic-bezier(0.32, 0.72, 0.35, 1);
+}

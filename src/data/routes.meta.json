@@ -1,0 +1,31 @@
+{
+  "_lisezMoi": "Métadonnées SEO / Open Graph par route. Ce fichier est lu à deux endroits : par src/hooks/useMeta.ts pour la navigation côté client, et par scripts/seo-routes.mjs qui écrit un index.html statique par route au moment du build. Modifier ici et nulle part ailleurs. urlParDefaut sert de repli quand aucune variable d'environnement n'est disponible, ce qui est le cas d'un build local suivi d'un upload manuel du dossier dist.",
+  "urlParDefaut": "https://moustapha-djite.netlify.app",
+  "imageParDefaut": "/assets/nolvea/overview.png",
+  "routes": [
+    {
+      "chemin": "/",
+      "titre": "Moustapha Djite — Data Analyst | Power BI & Business Intelligence",
+      "description": "Portfolio Data / BI de Moustapha Djite. Étude de cas Power BI : automatisation d'un reporting commercial, harmonisation de deux formats ERP, contrôles qualité.",
+      "image": "/assets/nolvea/overview.png"
+    },
+    {
+      "chemin": "/projects/nolvea",
+      "titre": "NOLVÉA DISTRIBUTION — Power BI Case Study | Moustapha Djite",
+      "description": "Étude de cas Power BI : 12 exports mensuels consolidés, deux formats ERP harmonisés, contrôles qualité, modèle en étoile et dashboard commercial en 4 pages.",
+      "image": "/assets/nolvea/overview.png"
+    },
+    {
+      "chemin": "/about",
+      "titre": "À propos — Moustapha Djite, Data Analyst",
+      "description": "Parcours et positionnement de Moustapha Djite, Data Analyst orienté Power BI, automatisation du reporting et qualité des données.",
+      "image": "/assets/nolvea/overview.png"
+    },
+    {
+      "chemin": "/contact",
+      "titre": "Contact — Moustapha Djite, Data Analyst",
+      "description": "Contacter Moustapha Djite, Data Analyst orienté Power BI et Business Intelligence : e-mail, LinkedIn, GitHub et CV.",
+      "image": "/assets/nolvea/overview.png"
+    }
+  ]
+}
