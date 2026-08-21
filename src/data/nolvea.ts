@@ -19,7 +19,7 @@ export const meta = {
   nom: 'Nolvéa Distribution',
   titre: "Du reporting Excel manuel à un outil de pilotage commercial automatisé",
   resume:
-    "Conception de bout en bout d'une solution Power BI : absorption de deux formats d'export ERP, fiabilisation des données, modèle analytique et dashboard interactif couvrant performance commerciale, clients, produits et rentabilité.",
+    "Conception de bout en bout d'une solution Power BI : intégration des exports de deux ERP, fiabilisation des données, modèle analytique et dashboard interactif couvrant performance commerciale, clients, produits et rentabilité.",
   resumeCourt:
     "Transformation d'un processus mensuel de consolidation et de contrôle en une chaîne Power Query / Power BI capable d'absorber les exports de deux ERP, fiabiliser les données et rendre l'analyse commerciale interactive.",
   mentionFictif:
