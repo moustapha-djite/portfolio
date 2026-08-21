@@ -112,17 +112,25 @@ function Visionneuse({ src, alt, legende, onFermer }: VisionneuseProps) {
 /* ---------------------------------------------------------------- Figure */
 
 interface FigureProps {
-  /** Nom de base du fichier dans /assets/nolvea, sans extension. */
+  /** Nom de base du fichier, sans extension. */
   nom: string;
   alt: string;
+  dossier?: string;
   legende?: string;
   large?: boolean;
   priorite?: boolean;
 }
 
-export function Figure({ nom, alt, legende, large, priorite }: FigureProps) {
+export function Figure({
+  nom,
+  alt,
+  dossier = 'nolvea',
+  legende,
+  large,
+  priorite,
+}: FigureProps) {
   const [ouvert, setOuvert] = useState(false);
-  const base = `/assets/nolvea/${nom}`;
+  const base = `/assets/${dossier}/${nom}`;
 
   const ouvrir = useCallback(() => setOuvert(true), []);
   const fermer = useCallback(() => setOuvert(false), []);
@@ -161,7 +169,7 @@ export function Stats({
   colonnes = 4,
   encadre,
 }: {
-  items: Stat[];
+  items: readonly Stat[];
   colonnes?: 3 | 4;
   encadre?: boolean;
 }) {

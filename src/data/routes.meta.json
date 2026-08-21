@@ -16,6 +16,11 @@
       "image": "/assets/nolvea/overview.png"
     },
     {
+  "chemin": "/projects/nolvea-python",
+  "titre": "NOLVÉA PYTHON DATA PIPELINE — Python ETL Case Study | Moustapha Djite",
+  "description": "Étude de cas Python : ingestion de 12 exports Excel issus de deux ERP, harmonisation, Data Quality, dédoublonnage, réconciliation, Parquet, tests Pytest et CI GitHub Actions."
+    },
+    {
       "chemin": "/about",
       "titre": "À propos — Moustapha Djite, Data Analyst",
       "description": "Parcours et positionnement de Moustapha Djite, Data Analyst orienté Power BI, automatisation du reporting et qualité des données.",

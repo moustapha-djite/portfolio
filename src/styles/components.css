@@ -419,6 +419,167 @@
   }
 }
 
+/* -------------------------------------------------- Grille de projets */
+
+.projets-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--e-6);
+}
+
+/*
+ * Les cartes de la grille restent verticales.
+ * L'ancien composant .projet devenait horizontal dès 720 px ;
+ * ce comportement convenait à une carte unique mais pas à une grille.
+ */
+.projets-grid .projet {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.projets-grid .projet__visuel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  padding: var(--e-5);
+  border-right: 0;
+  border-bottom: 1px solid var(--trait);
+  background: var(--fond);
+}
+
+.projets-grid .projet__visuel picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.projets-grid .projet__visuel img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: 1px solid var(--trait);
+  border-radius: var(--rayon-s);
+  border-bottom: 1px solid var(--trait);
+}
+
+.projets-grid .projet__corps {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: var(--e-6);
+}
+
+.projets-grid .projet__stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.projets-grid .projet__pied {
+  margin-top: auto;
+}
+
+
+/* ------------------------------------------ Visuel pipeline Python */
+
+.projet__visuel--pipeline {
+  text-decoration: none;
+}
+
+.projet-pipeline {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--e-6);
+  padding: var(--e-5);
+  border: 1px solid var(--trait);
+  border-radius: var(--rayon-s);
+  background: var(--blanc);
+}
+
+.projet-pipeline__badge {
+  position: absolute;
+  top: var(--e-4);
+  right: var(--e-4);
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--trait);
+  border-radius: 999px;
+  font-family: var(--f-data);
+  font-size: var(--t-petit);
+  font-weight: 600;
+  color: var(--turquoise);
+  background: var(--blanc);
+}
+
+.projet-pipeline__flux {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: var(--e-2);
+}
+
+.projet-pipeline__etape {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: var(--e-2);
+}
+
+.projet-pipeline__etape > span:first-child {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  padding: var(--e-3);
+  border: 1px solid var(--trait);
+  border-radius: var(--rayon-s);
+  font-family: var(--f-data);
+  font-size: var(--t-petit);
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--marine);
+  background: var(--fond);
+}
+
+.projet-pipeline__fleche {
+  flex: 0 0 auto;
+  color: var(--turquoise);
+  font-size: 1.15rem;
+}
+
+@media (min-width: 1000px) {
+  .projets-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 620px) {
+  .projet-pipeline__flux {
+    flex-direction: column;
+  }
+
+  .projet-pipeline__etape {
+    flex-direction: column;
+  }
+
+  .projet-pipeline__fleche {
+    transform: rotate(90deg);
+  }
+
+  .projet-pipeline__etape > span:first-child {
+    min-width: 10rem;
+  }
+}
+
 /* ---------------------------------------------------------------- Étiquettes */
 .etiquettes {
   display: flex;

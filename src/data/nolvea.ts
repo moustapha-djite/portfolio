@@ -61,7 +61,7 @@ export const probleme = {
   ],
   anomalies: [
     { valeur: '8', legende: 'libellés de canal pour 3 canaux réels', source: 'mesure' as Source },
-    { valeur: '7 513 €', legende: 'de doublons dans le CA avant contrôle', source: 'mesure' as Source },
+    { valeur: '7 512,54 €', legende: 'de doublons dans le CA avant contrôle', source: 'mesure' as Source },
     { valeur: '≈11 h', legende: 'de préparation mensuelle dans le scénario', source: 'scenario' as Source },
   ],
 };
@@ -132,7 +132,7 @@ export const qualite = {
   ],
   chiffres: [
     { valeur: '37 879 → 37 864', legende: 'lignes brutes puis après dédoublonnage', source: 'mesure' as Source },
-    { valeur: '7 513 €', legende: '16 458 774 € brut contre 16 451 262 € après contrôle', source: 'mesure' as Source },
+    { valeur: '7 512,54 €', legende: '16 458 774,21 € brut contre 16 451 261,67 € après contrôle', source: 'mesure' as Source },
     { valeur: '1 966', legende: 'lignes (5,2 %) qui ne se rattacheraient pas sans nettoyage des clés', source: 'mesure' as Source },
   ],
 };
