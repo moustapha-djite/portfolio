@@ -6,7 +6,7 @@ import { profil, liens } from '../data/site';
 
 const routes = [
   { to: '/', libelle: 'Accueil' },
-  { to: '/projects/nolvea', libelle: 'Projet Nolvéa' },
+  { to: '/#projets', libelle: 'Projets' },
   { to: '/about', libelle: 'À propos' },
   { to: '/contact', libelle: 'Contact' },
 ];
