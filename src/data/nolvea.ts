@@ -21,7 +21,7 @@ export const meta = {
   resume:
     "Conception de bout en bout d'une solution Power BI : absorption de deux formats d'export ERP, fiabilisation des données, modèle analytique et dashboard interactif couvrant performance commerciale, clients, produits et rentabilité.",
   resumeCourt:
-    "Transformation d'un processus mensuel de consolidation et de contrôle en une chaîne Power Query / Power BI capable d'absorber deux formats ERP, fiabiliser les données et rendre l'analyse commerciale interactive.",
+    "Transformation d'un processus mensuel de consolidation et de contrôle en une chaîne Power Query / Power BI capable d'absorber les exports de deux ERP, fiabiliser les données et rendre l'analyse commerciale interactive.",
   mentionFictif:
     "Projet portfolio — entreprise et données entièrement fictives, conçues pour reproduire un contexte réaliste de reporting commercial B2B.",
   etiquettes: ['Power BI', 'Power Query', 'DAX', 'Data Quality'],
@@ -29,7 +29,7 @@ export const meta = {
 
 export const statsHeros: Stat[] = [
   { valeur: '12', legende: 'fichiers mensuels consolidés', source: 'mesure' },
-  { valeur: '2', legende: 'formats ERP harmonisés', source: 'mesure' },
+  { valeur: '2', legende: 'ERP sources', source: 'mesure' },
   { valeur: '37 864', legende: 'lignes fiabilisées', source: 'mesure' },
   { valeur: '≈11 h → ≈15 min', legende: 'préparation mensuelle', source: 'scenario' },
 ];
@@ -83,7 +83,7 @@ export const avantApres = {
     titre: 'Après',
     items: [
       'Dépôt du nouveau fichier dans le dossier',
-      'Power Query absorbe les deux formats ERP',
+      'Power Query absorbe les deux ERP',
       'Consolidation des 12 fichiers automatisée',
       'Contrôles qualité intégrés au modèle',
       'Modèle analytique et mesures DAX',
